@@ -28,8 +28,8 @@ const styles = StyleSheet.create({
   container: {
     flex: 1,
     justifyContent: 'center',
-    alignItems: 'flex-start', // ✅ aligne tout le contenu à gauche
-    paddingHorizontal: 30, // ✅ espace depuis le bord gauche
+    alignItems: 'flex-start', 
+    paddingHorizontal: 30, 
     backgroundColor: '#fff',
   },
   header: {
